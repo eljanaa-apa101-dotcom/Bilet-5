@@ -1,0 +1,1033 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Steak-House.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Steak-House.fg7b1szagi.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\.gitignore",
+      "PackagePath": "staticwebassets\\Admin\\.gitignore"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\CHANGELOG.md",
+      "PackagePath": "staticwebassets\\Admin\\CHANGELOG.md"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\README.md",
+      "PackagePath": "staticwebassets\\Admin\\README.md"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\css\\maps\\style.css.map",
+      "PackagePath": "staticwebassets\\Admin\\css\\maps\\style.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\css\\style.css",
+      "PackagePath": "staticwebassets\\Admin\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\documentation\\documentation.html",
+      "PackagePath": "staticwebassets\\Admin\\documentation\\documentation.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Black.eot",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Black.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Black.ttf",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Black.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Black.woff",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Black.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Black.woff2",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Black.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Bold.eot",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Bold.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Bold.ttf",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Bold.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Bold.woff",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Bold.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Bold.woff2",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Bold.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Light.eot",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Light.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Light.ttf",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Light.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Light.woff",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Light.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Light.woff2",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Light.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Medium.eot",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Medium.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Medium.ttf",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Medium.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Medium.woff",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Medium.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Medium.woff2",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Medium.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Regular.eot",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Regular.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Regular.ttf",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Regular.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Regular.woff",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Regular.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\fonts\\Roboto\\Roboto-Regular.woff2",
+      "PackagePath": "staticwebassets\\Admin\\fonts\\Roboto\\Roboto-Regular.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\gulpfile.js",
+      "PackagePath": "staticwebassets\\Admin\\gulpfile.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\auth\\lockscreen-bg.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\auth\\lockscreen-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\auth\\login-bg.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\auth\\login-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\auth\\register-bg.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\auth\\register-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face1.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face10.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face10.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face11.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face11.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face12.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face12.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face13.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face13.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face14.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face14.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face15.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face15.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face16.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face16.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face17.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face17.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face18.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face18.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face19.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face19.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face2.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face20.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face20.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face21.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face21.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face22.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face22.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face23.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face23.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face24.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face24.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face25.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face25.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face26.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face26.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face27.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face27.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face3.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face4.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face5.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face6.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face7.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face7.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face8.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face8.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\faces\\face9.jpg",
+      "PackagePath": "staticwebassets\\Admin\\images\\faces\\face9.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\favicon.png",
+      "PackagePath": "staticwebassets\\Admin\\images\\favicon.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\logo-mini.svg",
+      "PackagePath": "staticwebassets\\Admin\\images\\logo-mini.svg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\images\\logo.svg",
+      "PackagePath": "staticwebassets\\Admin\\images\\logo.svg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\Chart.min.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\Chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\chart.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\chart.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\dashboard.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\dashboard.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\data-table.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\data-table.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\dataTables.bootstrap4.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\dataTables.bootstrap4.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\documentation.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\documentation.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\file-upload.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\file-upload.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\hoverable-collapse.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\hoverable-collapse.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\jquery.dataTables.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\jquery.dataTables.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\off-canvas.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\off-canvas.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\tabs.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\tabs.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\js\\template.js",
+      "PackagePath": "staticwebassets\\Admin\\js\\template.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\package.json",
+      "PackagePath": "staticwebassets\\Admin\\package.json"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\charts\\chartjs.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\charts\\chartjs.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\forms\\basic_elements.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\forms\\basic_elements.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\icons\\mdi.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\icons\\mdi.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\samples\\lock-screen.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\samples\\lock-screen.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\samples\\login-2.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\samples\\login-2.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\samples\\login.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\samples\\login.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\samples\\register-2.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\samples\\register-2.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\samples\\register.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\samples\\register.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\tables\\basic-table.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\tables\\basic-table.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\ui-features\\buttons.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\ui-features\\buttons.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\pages\\ui-features\\typography.html",
+      "PackagePath": "staticwebassets\\Admin\\pages\\ui-features\\typography.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\partials\\_footer.html",
+      "PackagePath": "staticwebassets\\Admin\\partials\\_footer.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\partials\\_navbar.html",
+      "PackagePath": "staticwebassets\\Admin\\partials\\_navbar.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\partials\\_settings-panel.html",
+      "PackagePath": "staticwebassets\\Admin\\partials\\_settings-panel.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\partials\\_sidebar.html",
+      "PackagePath": "staticwebassets\\Admin\\partials\\_sidebar.html"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\preview.png",
+      "PackagePath": "staticwebassets\\Admin\\preview.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_background.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_background.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_demo.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_demo.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_fonts.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_fonts.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_footer.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_footer.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_functions.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_functions.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_layouts.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_layouts.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_misc.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_navbar.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_navbar.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_reset.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_reset.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_sidebar.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_sidebar.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_typography.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_typography.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_utilities.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_utilities.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_variables.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_variables.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\_vertical-wrapper.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\_vertical-wrapper.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_badges.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_badges.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_bootstrap-progress.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_bootstrap-progress.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_buttons.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_cards.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_checkbox-radio.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_checkbox-radio.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_dropdown.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_dropdown.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_forms.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_forms.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_icons.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_icons.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_lists.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_lists.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\_tables.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\_tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\components\\plugin-overrides\\_data-tables.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\components\\plugin-overrides\\_data-tables.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\landing-screens\\_auth.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\landing-screens\\_auth.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\mixins\\_animation.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\mixins\\_animation.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\mixins\\_badges.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\mixins\\_badges.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\mixins\\_blockqoute.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\mixins\\_blockqoute.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\mixins\\_buttons.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\mixins\\_buttons.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\mixins\\_cards.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\mixins\\_cards.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\mixins\\_misc.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\mixins\\_misc.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\scss\\style.scss",
+      "PackagePath": "staticwebassets\\Admin\\scss\\style.scss"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\base\\vendor.bundle.base.css",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\base\\vendor.bundle.base.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\base\\vendor.bundle.base.js",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\base\\vendor.bundle.base.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\chart.js\\Chart.min.js",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\chart.js\\Chart.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.css",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.js",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\datatables.net-bs4\\dataTables.bootstrap4.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\datatables.net\\jquery.dataTables.js",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\datatables.net\\jquery.dataTables.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\mdi\\css\\materialdesignicons.min.css",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\mdi\\css\\materialdesignicons.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.eot",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.svg",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.ttf",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff2",
+      "PackagePath": "staticwebassets\\Admin\\vendors\\mdi\\fonts\\materialdesignicons-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\animate.min.css",
+      "PackagePath": "staticwebassets\\css\\animate.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\flexslider.css",
+      "PackagePath": "staticwebassets\\css\\flexslider.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\font-awesome.min.css",
+      "PackagePath": "staticwebassets\\css\\font-awesome.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\hover-min.css",
+      "PackagePath": "staticwebassets\\css\\hover-min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\magnific-popup.css",
+      "PackagePath": "staticwebassets\\css\\magnific-popup.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo-lightbox.css",
+      "PackagePath": "staticwebassets\\css\\nivo-lightbox.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\close.png",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\close.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\close@2x.png",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\close@2x.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\default.css",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\default.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\loading.gif",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\loading.gif"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\loading@2x.gif",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\loading@2x.gif"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\next.png",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\next.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\next@2x.png",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\next@2x.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\prev.png",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\prev.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\nivo_themes\\default\\prev@2x.png",
+      "PackagePath": "staticwebassets\\css\\nivo_themes\\default\\prev@2x.png"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\css\\style.css",
+      "PackagePath": "staticwebassets\\css\\style.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\FontAwesome.otf",
+      "PackagePath": "staticwebassets\\fonts\\FontAwesome.otf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\flexslider-icon.eot",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\flexslider-icon.svg",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.svg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\flexslider-icon.ttf",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\flexslider-icon.woff",
+      "PackagePath": "staticwebassets\\fonts\\flexslider-icon.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\fontawesome-webfont.eot",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.eot"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\fontawesome-webfont.svg",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.svg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\fontawesome-webfont.ttf",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.ttf"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\fontawesome-webfont.woff",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.woff"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\fonts\\fontawesome-webfont.woff2",
+      "PackagePath": "staticwebassets\\fonts\\fontawesome-webfont.woff2"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\about-img.jpg",
+      "PackagePath": "staticwebassets\\images\\about-img.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\chef1.jpg",
+      "PackagePath": "staticwebassets\\images\\chef1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\chef2.jpg",
+      "PackagePath": "staticwebassets\\images\\chef2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\chef3.jpg",
+      "PackagePath": "staticwebassets\\images\\chef3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\contact-bg.jpg",
+      "PackagePath": "staticwebassets\\images\\contact-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\gallery-img1.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery-img1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\gallery-img2.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery-img2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\gallery-img3.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery-img3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\gallery-img4.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery-img4.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\gallery-img5.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery-img5.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\gallery-img6.jpg",
+      "PackagePath": "staticwebassets\\images\\gallery-img6.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\home-bg-slideshow1.jpg",
+      "PackagePath": "staticwebassets\\images\\home-bg-slideshow1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\home-bg-slideshow2.jpg",
+      "PackagePath": "staticwebassets\\images\\home-bg-slideshow2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\home-bg-slideshow3.jpg",
+      "PackagePath": "staticwebassets\\images\\home-bg-slideshow3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\slide-img1.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-img1.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\slide-img2.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-img2.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\slide-img3.jpg",
+      "PackagePath": "staticwebassets\\images\\slide-img3.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\images\\video-bg.jpg",
+      "PackagePath": "staticwebassets\\images\\video-bg.jpg"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\custom.js",
+      "PackagePath": "staticwebassets\\js\\custom.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\imagesloaded.min.js",
+      "PackagePath": "staticwebassets\\js\\imagesloaded.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\isotope.js",
+      "PackagePath": "staticwebassets\\js\\isotope.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\isotope.min.js",
+      "PackagePath": "staticwebassets\\js\\isotope.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\jquery.backstretch.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.backstretch.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\jquery.flexslider-min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.flexslider-min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\jquery.js",
+      "PackagePath": "staticwebassets\\js\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\jquery.magnific-popup.min.js",
+      "PackagePath": "staticwebassets\\js\\jquery.magnific-popup.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\jquery.parallax.js",
+      "PackagePath": "staticwebassets\\js\\jquery.parallax.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\jquery.sticky.js",
+      "PackagePath": "staticwebassets\\js\\jquery.sticky.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\nivo-lightbox.min.js",
+      "PackagePath": "staticwebassets\\js\\nivo-lightbox.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\smoothscroll.js",
+      "PackagePath": "staticwebassets\\js\\smoothscroll.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\js\\wow.min.js",
+      "PackagePath": "staticwebassets\\js\\wow.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "C:\\Users\\ClassTime\\Desktop\\imt\\Steak-House\\Steak-House\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Steak-House.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Steak-House.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Steak-House.props",
+      "PackagePath": "build\\Steak-House.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Steak-House.props",
+      "PackagePath": "buildMultiTargeting\\Steak-House.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Steak-House.props",
+      "PackagePath": "buildTransitive\\Steak-House.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

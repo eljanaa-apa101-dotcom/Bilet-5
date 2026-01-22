@@ -1,0 +1,14 @@
+﻿@model Steak_House.Areas.Admin.ViewModels.AccountVM.RegisterVM
+
+
+<h2>Register</h2>
+<form asp-action="Register" method="post">
+    <<form asp-action="Register" method="post">
+        <input asp-for="Name" placeholder="Name" class="form-control" />
+        <input asp-for="Surname" placeholder="Surname" class="form-control" />
+        <input asp-for="Email" placeholder="Email" class="form-control" />
+        <input asp-for="Password" type="password" placeholder="Password" class="form-control" />
+        <input asp-for="ConfirmPassword" type="password" placeholder="Confirm Password" class="form-control" />
+        <button type="submit" class="btn btn-primary">Register</button>
+    </form>
+</form>
